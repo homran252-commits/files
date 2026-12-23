@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0f2744">
+<title>أرشيف الملفات</title>
+<style>
+:root{--navy:#0f2744;--navy2:#123a5c;--ink:#16202b;--mut:#6b7a8c;--line:#e3e8ee;--bg:#f4f6f9;--acc:#0e7c6b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Segoe UI',Tahoma,'Noto Kufi Arabic','Noto Naskh Arabic',system-ui,sans-serif;font-size:16px;line-height:1.5}
+header{background:linear-gradient(150deg,var(--navy),var(--navy2));color:#fff;padding:22px 16px 18px;border-radius:0 0 18px 18px}
+header h1{margin:0 0 6px;font-size:22px;font-weight:700}
+header p{margin:0;color:#c6d4e2;font-size:14px}
+.wrap{max-width:720px;margin:0 auto}
+.search{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 16px 8px}
+.search input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#fff;box-shadow:0 1px 2px rgba(16,32,50,.06)}
+.search input:focus{outline:2px solid #b9d6d0;border-color:var(--acc)}
+nav{display:flex;gap:8px;overflow-x:auto;padding:2px 16px 12px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;background:#fff;border:1px solid var(--line);color:var(--ink);text-decoration:none;padding:7px 12px;border-radius:999px;font-size:13px;white-space:nowrap}
+.chip b{color:var(--acc);font-weight:700;margin-inline-start:4px}
+main{padding:0 16px 40px}
+section{margin:0 0 22px}
+section h2{display:flex;align-items:center;gap:8px;font-size:17px;margin:0 0 10px;padding:0 2px}
+section h2::before{content:"";width:9px;height:9px;border-radius:3px;background:var(--acc);display:inline-block}
+.count{margin-inline-start:auto;font-size:12px;font-weight:400;color:var(--mut)}
+.file{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin:0 0 8px;text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(16,32,50,.05)}
+.file:active{transform:scale(.995);background:#fafcfd}
+.badge{flex:0 0 auto;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:11px;font-weight:700;letter-spacing:.3px;color:#fff}
+.badge.pdf{background:#b4232a}
+.badge.docx{background:#1f5fa8}
+.badge.zip{background:#7a4bb5}
+.badge.html{background:#0e7c6b}
+.txt{flex:1 1 auto;min-width:0}
+.name{display:block;font-size:15px;font-weight:600}
+.note{display:block;font-size:12.5px;color:var(--mut);margin-top:2px}
+.dl{flex:0 0 auto;background:#eef6f4;color:var(--acc);border:1px solid #cfe6e1;border-radius:10px;padding:7px 12px;font-size:13px;font-weight:700}
+.empty{display:none;padding:28px 4px;color:var(--mut);text-align:center;font-size:14px}
+footer{padding:0 16px 34px;color:var(--mut);font-size:12px;text-align:center}
+@media (prefers-color-scheme:dark){
+body{background:#0d141b;color:#e8eef5}
+.search{background:#0d141b}
+.search input{background:#141e28;border-color:#243140;color:#e8eef5}
+.chip{background:#141e28;border-color:#243140;color:#e8eef5}
+.file{background:#141e28;border-color:#243140}
+.file:active{background:#182430}
+.dl{background:#10241f;border-color:#1d4a41;color:#63c9b6}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>أرشيف الملفات</h1>
+<p>كل ملفاتي في مكان واحد — دوس على أي ملف ينزل على طول على تليفونك.</p>
+</div></header>
+<div class="search"><div class="wrap"><input id="q" type="search" placeholder="دوّر بالاسم… مثلاً: كنترول، حزمة، مراجعة" autocomplete="off"></div></div>
+<nav class="wrap"><a class="chip" href="#control">أوراق الكنترول <b>10</b></a><a class="chip" href="#packs">حزم للطباعة <b>8</b></a><a class="chip" href="#notes">مذكرات ومراجعات <b>4</b></a><a class="chip" href="#other">ملفات تانية <b>2</b></a></nav>
+<main class="wrap">
+<div class="empty" id="empty">مفيش ملف بالاسم ده.</div>
+<section id="control"><h2>أوراق الكنترول<span class="count">10 ملف</span></h2><a class="file" href="control-1-exam-covers.docx" download="1) أغلفة ورق الأسئلة والإجابة.docx" data-s="1) أغلفة ورق الأسئلة والإجابة وورد — قابل للتعديل control-1-exam-covers.docx أوراق الكنترول"><span class="badge docx">DOCX</span><span class="txt"><span class="name">1) أغلفة ورق الأسئلة والإجابة</span><span class="note">وورد — قابل للتعديل · 37 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="control-1-exam-covers.pdf" download="1) أغلفة ورق الأسئلة والإجابة.pdf" data-s="1) أغلفة ورق الأسئلة والإجابة PDF — جاهز للطباعة control-1-exam-covers.pdf أوراق الكنترول"><span class="badge pdf">PDF</span><span class="txt"><span class="name">1) أغلفة ورق الأسئلة والإجابة</span><span class="note">PDF — جاهز للطباعة · 47 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="control-2-absence-minutes.docx" download="2) محاضر التخلف.docx" data-s="2) محاضر التخلف وورد — قابل للتعديل control-2-absence-minutes.docx أوراق الكنترول"><span class="badge docx">DOCX</span><span class="txt"><span class="name">2) محاضر التخلف</span><span class="note">وورد — قابل للتعديل · 37 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="control-2-absence-minutes.pdf" download="2) محاضر التخلف.pdf" data-s="2) محاضر التخلف PDF — جاهز للطباعة control-2-absence-minutes.pdf أوراق الكنترول"><span class="badge pdf">PDF</span><span class="txt"><span class="name">2) محاضر التخلف</span><span class="note">PDF — جاهز للطباعة · 46 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="control-3-attendance.docx" download="3) كشوف الحضور والتوقيع.docx" data-s="3) كشوف الحضور والتوقيع وورد — قابل للتعديل control-3-attendance.docx أوراق الكنترول"><span class="badge docx">DOCX</span><span class="txt"><span class="name">3) كشوف الحضور والتوقيع</span><span class="note">وورد — قابل للتعديل · 37 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="control-3-attendance.pdf" download="3) كشوف الحضور والتوقيع.pdf" data-s="3) كشوف الحضور والتوقيع PDF — جاهز للطباعة control-3-attendance.pdf أوراق الكنترول"><span class="badge pdf">PDF</span><span class="txt"><span class="name">3) كشوف الحضور والتوقيع</span><span class="note">PDF — جاهز للطباعة · 45 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="control-4-ten-forms.docx" download="4) النماذج العشرة.docx" data-s="4) النماذج العشرة وورد — قابل للتعديل control-4-ten-forms.docx أوراق الكنترول"><span class="badge docx">DOCX</span><span class="txt"><span class="name">4) النماذج العشرة</span><span class="note">وورد — قابل للتعديل · 41 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="control-4-ten-forms.pdf" download="4) النماذج العشرة.pdf" data-s="4) النماذج العشرة PDF — جاهز للطباعة control-4-ten-forms.pdf أوراق الكنترول"><span class="badge pdf">PDF</span><span class="txt"><span class="name">4) النماذج العشرة</span><span class="note">PDF — جاهز للطباعة · 64 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="work-distribution.docx" download="ورقة توزيع العمل على أعضاء الكنترول.docx" data-s="ورقة توزيع العمل على أعضاء الكنترول وورد — قابل للتعديل work-distribution.docx أوراق الكنترول"><span class="badge docx">DOCX</span><span class="txt"><span class="name">ورقة توزيع العمل على أعضاء الكنترول</span><span class="note">وورد — قابل للتعديل · 39 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="work-distribution.pdf" download="ورقة توزيع العمل على أعضاء الكنترول.pdf" data-s="ورقة توزيع العمل على أعضاء الكنترول PDF — جاهز للطباعة work-distribution.pdf أوراق الكنترول"><span class="badge pdf">PDF</span><span class="txt"><span class="name">ورقة توزيع العمل على أعضاء الكنترول</span><span class="note">PDF — جاهز للطباعة · 42 KB</span></span><span class="dl">تنزيل</span></a></section><section id="packs"><h2>حزم للطباعة<span class="count">8 ملف</span></h2><a class="file" href="pack-1-letter-cards.docx" download="حزمة 1 — بطاقات الحروف عربي وإنجليزي.docx" data-s="حزمة 1 — بطاقات الحروف عربي وإنجليزي وورد — قابل للتعديل pack-1-letter-cards.docx حزم للطباعة"><span class="badge docx">DOCX</span><span class="txt"><span class="name">حزمة 1 — بطاقات الحروف عربي وإنجليزي</span><span class="note">وورد — قابل للتعديل · 38 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="pack-1-letter-cards.pdf" download="حزمة 1 — بطاقات الحروف عربي وإنجليزي.pdf" data-s="حزمة 1 — بطاقات الحروف عربي وإنجليزي PDF — جاهز للطباعة pack-1-letter-cards.pdf حزم للطباعة"><span class="badge pdf">PDF</span><span class="txt"><span class="name">حزمة 1 — بطاقات الحروف عربي وإنجليزي</span><span class="note">PDF — جاهز للطباعة · 51 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="pack-2-dot-to-dot.docx" download="حزمة 2 — توصيل الأرقام 20 و30.docx" data-s="حزمة 2 — توصيل الأرقام 20 و30 وورد — قابل للتعديل pack-2-dot-to-dot.docx حزم للطباعة"><span class="badge docx">DOCX</span><span class="txt"><span class="name">حزمة 2 — توصيل الأرقام 20 و30</span><span class="note">وورد — قابل للتعديل · 81 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="pack-2-dot-to-dot.pdf" download="حزمة 2 — توصيل الأرقام 20 و30.pdf" data-s="حزمة 2 — توصيل الأرقام 20 و30 PDF — جاهز للطباعة pack-2-dot-to-dot.pdf حزم للطباعة"><span class="badge pdf">PDF</span><span class="txt"><span class="name">حزمة 2 — توصيل الأرقام 20 و30</span><span class="note">PDF — جاهز للطباعة · 82 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="pack-3-word-search.docx" download="حزمة 3 — البحث عن الكلمات العربية.docx" data-s="حزمة 3 — البحث عن الكلمات العربية وورد — قابل للتعديل pack-3-word-search.docx حزم للطباعة"><span class="badge docx">DOCX</span><span class="txt"><span class="name">حزمة 3 — البحث عن الكلمات العربية</span><span class="note">وورد — قابل للتعديل · 41 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="pack-3-word-search.pdf" download="حزمة 3 — البحث عن الكلمات العربية.pdf" data-s="حزمة 3 — البحث عن الكلمات العربية PDF — جاهز للطباعة pack-3-word-search.pdf حزم للطباعة"><span class="badge pdf">PDF</span><span class="txt"><span class="name">حزمة 3 — البحث عن الكلمات العربية</span><span class="note">PDF — جاهز للطباعة · 41 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="pack-4-certificates.docx" download="حزمة 4 — شهادات التشجيع والتفوق.docx" data-s="حزمة 4 — شهادات التشجيع والتفوق وورد — قابل للتعديل pack-4-certificates.docx حزم للطباعة"><span class="badge docx">DOCX</span><span class="txt"><span class="name">حزمة 4 — شهادات التشجيع والتفوق</span><span class="note">وورد — قابل للتعديل · 37 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="pack-4-certificates.pdf" download="حزمة 4 — شهادات التشجيع والتفوق.pdf" data-s="حزمة 4 — شهادات التشجيع والتفوق PDF — جاهز للطباعة pack-4-certificates.pdf حزم للطباعة"><span class="badge pdf">PDF</span><span class="txt"><span class="name">حزمة 4 — شهادات التشجيع والتفوق</span><span class="note">PDF — جاهز للطباعة · 39 KB</span></span><span class="dl">تنزيل</span></a></section><section id="notes"><h2>مذكرات ومراجعات<span class="count">4 ملف</span></h2><a class="file" href="revision-programming-ai-1sec-t1.pdf" download="مراجعة البرمجة والذكاء الاصطناعي — أولى ثانوي ترم 1.pdf" data-s="مراجعة البرمجة والذكاء الاصطناعي — أولى ثانوي ترم 1 PDF revision-programming-ai-1sec-t1.pdf مذكرات ومراجعات"><span class="badge pdf">PDF</span><span class="txt"><span class="name">مراجعة البرمجة والذكاء الاصطناعي — أولى ثانوي ترم 1</span><span class="note">PDF · 1.2 MB</span></span><span class="dl">تنزيل</span></a><a class="file" href="revision-integrated-science-1sec-t1.pdf" download="مراجعة العلوم المتكاملة — أولى ثانوي ترم 1.pdf" data-s="مراجعة العلوم المتكاملة — أولى ثانوي ترم 1 PDF revision-integrated-science-1sec-t1.pdf مذكرات ومراجعات"><span class="badge pdf">PDF</span><span class="txt"><span class="name">مراجعة العلوم المتكاملة — أولى ثانوي ترم 1</span><span class="note">PDF · 922 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="test-yourself-science-1prep-t1.pdf" download="امتحن نفسك — علوم أولى إعدادي ترم 1.pdf" data-s="امتحن نفسك — علوم أولى إعدادي ترم 1 PDF test-yourself-science-1prep-t1.pdf مذكرات ومراجعات"><span class="badge pdf">PDF</span><span class="txt"><span class="name">امتحن نفسك — علوم أولى إعدادي ترم 1</span><span class="note">PDF · 1.0 MB</span></span><span class="dl">تنزيل</span></a><a class="file" href="test-yourself-integrated-science-1sec-t1.pdf" download="امتحن نفسك — علوم متكاملة أولى ثانوي ترم 1.pdf" data-s="امتحن نفسك — علوم متكاملة أولى ثانوي ترم 1 PDF test-yourself-integrated-science-1sec-t1.pdf مذكرات ومراجعات"><span class="badge pdf">PDF</span><span class="txt"><span class="name">امتحن نفسك — علوم متكاملة أولى ثانوي ترم 1</span><span class="note">PDF · 841 KB</span></span><span class="dl">تنزيل</span></a></section><section id="other"><h2>ملفات تانية<span class="count">2 ملف</span></h2><a class="file" href="inventory-2026-12-22.docx" download="جردة كل الشغل — 23 نوفمبر إلى 22 ديسمبر 2026.docx" data-s="جردة كل الشغل — 23 نوفمبر إلى 22 ديسمبر 2026 وورد — 112 بند بالتاريخ والحالة inventory-2026-12-22.docx ملفات تانية"><span class="badge docx">DOCX</span><span class="txt"><span class="name">جردة كل الشغل — 23 نوفمبر إلى 22 ديسمبر 2026</span><span class="note">وورد — 112 بند بالتاريخ والحالة · 45 KB</span></span><span class="dl">تنزيل</span></a><a class="file" href="inventory-2026-12-22.pdf" download="جردة كل الشغل — 23 نوفمبر إلى 22 ديسمبر 2026.pdf" data-s="جردة كل الشغل — 23 نوفمبر إلى 22 ديسمبر 2026 PDF inventory-2026-12-22.pdf ملفات تانية"><span class="badge pdf">PDF</span><span class="txt"><span class="name">جردة كل الشغل — 23 نوفمبر إلى 22 ديسمبر 2026</span><span class="note">PDF · 65 KB</span></span><span class="dl">تنزيل</span></a></section>
+</main>
+<footer>الصفحة دي ملفات خاصة — متبعتش اللينك لحد.</footer>
+<script>
+var q=document.getElementById('q'),empty=document.getElementById('empty');
+q.addEventListener('input',function(){
+ var v=q.value.trim().toLowerCase();var shown=0;
+ document.querySelectorAll('section').forEach(function(s){
+  var n=0;s.querySelectorAll('.file').forEach(function(f){
+   var ok=!v||f.dataset.s.toLowerCase().indexOf(v)>-1;
+   f.style.display=ok?'':'none';if(ok)n++;
+  });
+  s.style.display=n?'':'none';shown+=n;
+ });
+ empty.style.display=shown?'none':'block';
+});
+</script>
+</body>
+</html>
